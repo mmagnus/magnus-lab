@@ -483,8 +483,11 @@ nav a.nav-cta{display:none}
 .media .body{grid-column:1; grid-row:2}
 .media .thumb{grid-column:2; grid-row:1/span 2}
 @media (max-width:720px){
+  /* on phones the picture comes first, then the date, then the text */
   .media .item{grid-template-columns:1fr}
-  .media .thumb{max-width:320px}
+  .media .thumb{grid-column:1; grid-row:1; max-width:320px; justify-self:start; margin-bottom:14px}
+  .media .when{grid-column:1; grid-row:2}
+  .media .body{grid-column:1; grid-row:3; padding-right:0}
 }
 .play .glyph{
   flex:none; width:58px; height:42px; border-radius:11px; background:#cc1f1a;
