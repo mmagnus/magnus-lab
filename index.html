@@ -470,6 +470,15 @@ nav a.nav-cta{display:none}
 .media .item h3{font-size:19px; margin:0 0 6px; letter-spacing:-.01em; line-height:1.25}
 .media .item p{font-size:16px}
 .media{margin-top:clamp(18px,2.5vw,26px)}
+.media .item{display:grid; grid-template-columns:1fr 190px; gap:22px; align-items:start}
+.media .body{min-width:0}
+.media .thumb{display:block; line-height:0; border-radius:10px; overflow:hidden;
+  border:1px solid var(--line); background:var(--surface)}
+.media .thumb img{width:100%; height:auto; aspect-ratio:16/9; object-fit:cover; display:block}
+.media .when{grid-column:1/-1}
+@media (max-width:720px){
+  .media .item{grid-template-columns:1fr}
+  .media .thumb{max-width:260px}
 .play .glyph{
   flex:none; width:58px; height:42px; border-radius:11px; background:#cc1f1a;
   display:grid; place-items:center;
@@ -1438,22 +1447,34 @@ footer{border-top:3px solid var(--accent-2); padding-block:32px; color:var(--ink
         <div class="news media">
           <article class="item">
             <div class="when"><span class="kind k-outreach">Webinar</span><time datetime="2025-12-16">December 2025</time></div>
+            <div class="body">
             <h3>&#8220;&#346;cie&#380;ki przysz&#322;o&#347;ci&#8221; &#8212; careers in STEM</h3>
             <p>An evening webinar on what careers in science, business and STEM really look like,
                with Kaja Milanowska-Zabel and Micha&#322; Prendecki, hosted by Cezary Odrzyg&#243;&#378;d&#378;
                for Fundacja Discover Your Mind.<a class="src" rel="noopener" target="_blank" href="https://www.youtube.com/watch?v=Tn9YbOxjXFs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 2.5 15.3 0 18M12 3c-2.5 2.7-2.5 15.3 0 18"/></svg>youtube.com</a></p>
+          </div>
+
+          <a class="thumb" rel="noopener" target="_blank" href="https://www.youtube.com/watch?v=Tn9YbOxjXFs"><img loading="lazy" src="https://img.youtube.com/vi/Tn9YbOxjXFs/mqdefault.jpg" alt="" width="320" height="180" onerror="this.closest('.thumb').remove()"></a>
           </article>
           <article class="item">
             <div class="when"><span class="kind k-outreach">Interview</span><time datetime="2024-05-17">May 2024</time></div>
+            <div class="body">
             <h3>&#8220;Grasz kartami, kt&#243;re masz&#8221;</h3>
             <p>A conversation with Roman Martyn&#243;w for the Wyk&#322;adownia series at ANS Leszno,
                about following your own goals in research.<a class="src" rel="noopener" target="_blank" href="https://www.youtube.com/watch?v=phHpt6Hqe7I"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 2.5 15.3 0 18M12 3c-2.5 2.7-2.5 15.3 0 18"/></svg>youtube.com</a></p>
+          </div>
+
+          <a class="thumb" rel="noopener" target="_blank" href="https://www.youtube.com/watch?v=phHpt6Hqe7I"><img loading="lazy" src="https://img.youtube.com/vi/phHpt6Hqe7I/mqdefault.jpg" alt="" width="320" height="180" onerror="this.closest('.thumb').remove()"></a>
           </article>
           <article class="item">
             <div class="when"><span class="kind k-outreach">Live stream</span><time datetime="2022-01-13">January 2022</time></div>
+            <div class="body">
             <h3>&#8220;By&#263; naukowcem, czyli biologia u progu nieznanego&#8221;</h3>
             <p>A Zawodowy Stream broadcast for people weighing a research career in biology and
                chemistry &#8212; medicine is not the only path.<a class="src" rel="noopener" target="_blank" href="https://www.youtube.com/watch?v=SBtiVU4y6go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 2.5 15.3 0 18M12 3c-2.5 2.7-2.5 15.3 0 18"/></svg>youtube.com</a></p>
+          </div>
+
+          <a class="thumb" rel="noopener" target="_blank" href="https://www.youtube.com/watch?v=SBtiVU4y6go"><img loading="lazy" src="https://img.youtube.com/vi/SBtiVU4y6go/mqdefault.jpg" alt="" width="320" height="180" onerror="this.closest('.thumb').remove()"></a>
           </article>
         </div>
       </div>
