@@ -457,6 +457,7 @@ nav a.nav-cta{display:none}
   padding:20px 22px; box-shadow:var(--shadow);
 }
 .play:hover{border-color:var(--accent-3)}
+.plays{display:grid; gap:12px; min-width:0}
 .play .glyph{
   flex:none; width:58px; height:42px; border-radius:11px; background:#cc1f1a;
   display:grid; place-items:center;
@@ -1424,21 +1425,33 @@ footer{border-top:3px solid var(--accent-2); padding-block:32px; color:var(--ink
              lectures, panels and media appearances, recorded and shared so that anyone can watch
              them later. One of them is &#8220;Grasz kartami, kt&#243;re masz&#8221;, a conversation
              with Roman Martyn&#243;w for the Wyk&#322;adownia series at ANS Leszno (in Polish, May 2024),
-             about following your own goals in research.</p>
+             about following your own goals in research; another is a live Zawodowy Stream broadcast
+             on what a research career in biology actually looks like (in Polish, January 2022).</p>
         </div>
         <div class="sig-links">
           <a class="btn btn-ghost" href="#news">See all talks in News</a>
         </div>
       </div>
-      <a class="play" rel="noopener" target="_blank" href="https://www.youtube.com/watch?v=phHpt6Hqe7I">
-        <span class="glyph" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="#fff"><path d="M8 5v14l11-7z"></path></svg>
-        </span>
-        <span class="txt">
-          <b>&#8220;Grasz kartami, kt&#243;re masz&#8221; &#8212; a conversation with Roman Martyn&#243;w</b>
-          <span>ANS Leszno TV &#183; May 2024</span>
-        </span>
-      </a>
+      <div class="plays">
+        <a class="play" rel="noopener" target="_blank" href="https://www.youtube.com/watch?v=phHpt6Hqe7I">
+          <span class="glyph" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="#fff"><path d="M8 5v14l11-7z"></path></svg>
+          </span>
+          <span class="txt">
+            <b>&#8220;Grasz kartami, kt&#243;re masz&#8221; &#8212; a conversation with Roman Martyn&#243;w</b>
+            <span>ANS Leszno TV &#183; May 2024</span>
+          </span>
+        </a>
+        <a class="play" rel="noopener" target="_blank" href="https://www.youtube.com/watch?v=SBtiVU4y6go">
+          <span class="glyph" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="#fff"><path d="M8 5v14l11-7z"></path></svg>
+          </span>
+          <span class="txt">
+            <b>&#8220;By&#263; naukowcem, czyli biologia u progu nieznanego&#8221;</b>
+            <span>Zawodowy Stream &#183; January 2022</span>
+          </span>
+        </a>
+      </div>
       </div>
     </div>
   </section>
